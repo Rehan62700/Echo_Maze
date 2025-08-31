@@ -1,0 +1,10 @@
+^E:\PROJECTS_\GAME\ECHO_MAZE\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SE:/Projects_/Game/Echo_Maze -BE:/Projects_/Game/Echo_Maze/build --check-stamp-file E:/Projects_/Game/Echo_Maze/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

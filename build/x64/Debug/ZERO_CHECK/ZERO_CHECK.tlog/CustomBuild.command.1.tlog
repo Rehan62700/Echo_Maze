@@ -1,0 +1,10 @@
+^E:\PROJECTS_\GAME\ECHO_MAZE\BUILD\CMAKEFILES\3368C8C997DB5E44F2C69193FB1C5C76\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SE:/Projects_/Game/Echo_Maze -BE:/Projects_/Game/Echo_Maze/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file E:/Projects_/Game/Echo_Maze/build/EchoMaze.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

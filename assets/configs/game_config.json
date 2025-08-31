@@ -1,0 +1,15 @@
+{
+  "tile_size": 24.0,
+  "maze": { "width": 28, "height": 31, "reconfig": { "period_sec": 8.0, "budget": 6, "oversample": 3 } },
+  "player": { "speed_cells_per_sec": 5.0 },
+  "ghosts": { "base_speed": 4.5, "frightened_speed_factor": 0.6 },
+  "visuals": { "bloom_intensity": 1.2, "glitch_strength": 0.4, "dissolve_time": 0.35 },
+  "audio": { "music_volume": 0.5, "sfx_volume": 0.8 },
+  "controls": {
+    "left": "A",
+    "right": "D",
+    "up": "W",
+    "down": "S",
+    "pause": "Escape"
+  }
+}
